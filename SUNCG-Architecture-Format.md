@@ -1,4 +1,4 @@
-The SUNCG architecture is exported in two formats: `*.arch.json` and `*.wall.txt`.
+The SUNCG architecture is exported in two formats: `*.arch.json` and `*.wall`.
 
 In the exported `*.arch.json` format:
 * Walls are segments with two endpoints with height and depth
@@ -102,7 +102,7 @@ JSON Example (include walls, ceiling, floor, ground):
 } 
 ```
 
-ASCII format (contains walls only):
+ASCII `*.wall` format (contains walls only):
 
 Each line represents a wall segment (with doors cut out)
 
