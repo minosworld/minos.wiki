@@ -1,12 +1,9 @@
 Welcome to the minos wiki!
 
 Please the main [Minos repository](../../) for the following:
-
-[API](../../blob/master/API.md)
-
-[FAQ](../../blob/master/FAQ.md)
-
-[CHANGELOG](../../blob/master/CHANGELOG.md)
+- [API](../../blob/master/API.md)
+- [FAQ](../../blob/master/FAQ.md)
+- CHANGELOG](../../blob/master/CHANGELOG.md)
 
 
 # Coordinate Frame
