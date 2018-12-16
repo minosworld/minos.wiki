@@ -12,3 +12,5 @@ point_goal,1,mp3d.17DRP5sb8fy,0,-0.6081,0.5362,1.2773,,goal,
 -,-,-,1,2.9483,0.5444,3.3210,3.2470,idle,
 -,-,-,2,2.9483,0.5444,3.3210,3.2470,idle,
 ```
+
+The `position` of the agent is given by `px,py,pz`.  The rotation of the agent about the up axis (Y) is given by `rotation` (in radians).  
