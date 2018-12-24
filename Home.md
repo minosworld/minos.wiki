@@ -1,6 +1,6 @@
 Welcome to the minos wiki!
 
-Please the main [Minos repository](../../) for the following:
+Please the main [Minos repository](../) for how to install Minos and the following:
 - [API](../../blob/master/API.md)
 - [FAQ](../../blob/master/FAQ.md)
 - [CHANGELOG](../../blob/master/CHANGELOG.md)
